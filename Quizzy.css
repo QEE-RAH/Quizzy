@@ -1,0 +1,156 @@
+    body{
+    background-color: #0B1120;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 30%;
+    min-height: 120vh;
+    border: 1px solid blueviolet;
+    border-radius: 15px;
+    padding: 0 15px 0 15px;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.two{
+    display: flex;
+    align-items: center;
+    color: white;
+}
+.fa-cube{
+    color: blueviolet;
+}
+.fa-moon{
+    color: white;
+}
+.moon {
+    background-color: #0B1120;
+    border: 1px solid grey;
+    width: 27px;
+    border-radius: 7px;
+    align-items: center;
+}
+.test{
+    line-height: 1.5;
+}
+.test h3{
+    text-align: center;
+    color: white;
+    font-size: 26px;
+    font-family: monospace;
+    font-weight: 100;
+    line-height: 1.5;
+}
+.challenge{
+    color: blueviolet;
+}
+.test p{
+    color: white;
+    text-align: center;
+    font-size: 12px;
+}
+.image img{
+    width: 20vw;
+}
+.image{
+    text-align: center;
+}
+.box{
+    width: 17vw;
+    background-color: rgba(169, 169, 169, 0.048);
+    color: white;
+    border: 1px solid rgba(169, 169, 169, 0.048);
+    border-radius: 10px;
+    align-items: center;
+    margin: 0 auto;
+    padding: 10px 30px 15px 30px;
+}
+.choose{
+    line-height: 0;
+    font-size: 10px;
+    font-family: monospace;
+}
+.choose select{
+    background-color: #0B1120;
+    color: white;
+    border: 1px solid rgba(169, 169, 169, 0.048);
+    border-radius: 5px;
+    width: 98%;
+    padding: 5px;
+    margin-bottom: 5px;
+}
+.select{
+    line-height: 0;
+    font-size: 10px;
+    font-family: monospace;
+}
+.timer{
+    display: flex;
+    justify-content: space-between;
+}
+.timer button{
+    background-color: #0B1120;
+    color: white;
+    border: 1px solid rgba(169, 169, 169, 0.048);
+    border-radius: 5px;
+    padding: 5px;
+}
+.timer button:hover{
+    background-color: #4F46E5;
+}
+.quiz button{
+    background-color: #4F46E5;
+    width: 98%;
+    padding: 5px;
+    border-radius: 5px;
+    border:  1px solid #4F46E5;
+    margin-top: 10px;
+    color: white;
+}
+.rectangle{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 80%;
+    height: 50px;
+    padding: 5px 5px;
+    margin: 0 auto;
+    margin-top: 2rem;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.05);
+    color: white;
+}
+.high h3,
+.high p{
+    margin: 0;
+}
+.rectangle hr{
+    height: 30px; 
+}
+.high{
+    text-align: center;
+    gap: 0;
+}
+.high p{
+    font-size: 10px;
+    font-family: monospace;
+}
+.high h3{
+    font-family: monospace;
+    font-size: 16px;
+    font-weight: 100;
+}
+.fa-circle-question{
+    color: limegreen;
+}
+.fa-trophy{
+    color: gold;
+}
+.fa-chart-simple{
+    color: #6760ea;
+}
